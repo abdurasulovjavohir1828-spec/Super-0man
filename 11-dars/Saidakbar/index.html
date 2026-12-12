@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<!-- ⓪ <head> ichiga: SweetAlert2 kutubxonasi -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<!-- </body> dan oldin -->
+
+
+
+</head>
+<body>
+
+
+
+
+    <form id="forma">
+  <label for="ism">Ismingiz</label>  <!-- ① -->
+  <input id="ism" type="text" required>  <!-- ② -->
+  <label for="savol">Savolingiz</label>
+  <textarea id="savol" required></textarea>  <!-- ③ -->
+  <button type="submit">Yuborish</button>  <!-- ④ -->
+</form>
+
+<!-- </body> dan oldin -->
+<script>
+  const forma = document.querySelector('#forma')
+  forma.addEventListener('submit', (e) => {
+    e.preventDefault()  // ① sahifa qayta yuklanmasin
+    Swal.fire({  // ② chiroyli oyna
+      title: 'Rahmat, ' + forma.ism.value + '!',
+      icon: 'success'
+    })
+    forma.reset()  // ③ kataklar tozalanadi
+  })
+</script>
+</body>
+</html>
